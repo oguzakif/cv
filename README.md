@@ -1,77 +1,82 @@
-# Oguz Akif Tufekcioglu
+# Oğuz Akif Tüfekcioğlu's CV
 
-_Computer Engineering Student based in Izmir, Turkey_ <br>
+- Email: [oguztufek@gmail.com](mailto:oguztufek@gmail.com)
+- Location: Ankara, Türkiye
+- LinkedIn: [oguzakif](https://linkedin.com/in/oguzakif)
+- GitHub: [oguzakif](https://github.com/oguzakif)
 
-([Email](mailto:oguztufek@gmail.com) / [LinkedIn](https://www.linkedin.com/in/oguzakiftufekcioglu/) / [GitHub](https://github.com/oguzakif/))
 
-## 💻 Professional Experience
+# About
 
-**Data Engineer Intern** @ [ALGOMEDI](https://www.algomedi.com/) _(July 2022 - Present)_ <br>
-Smart Medical Appointment project that helps to patients with their branch choice.
-  - Building a ontology based database that provides semtomps with their related branch.
-  - Building models with CNN, RNN algorithms.
-  - **_Technologies used:_** Python,Tensorflow, Keras, Hugging Face, Pandas, Numpy).
-<br><br>
+AI engineer and M.Sc. researcher about Sign Language Spotting with a track record of converting complex ideas into high-impact products, worked on multiple fields such as Healthcare, Construction Industry and IoT. Also experienced in multiple fields in Artificial Intelligence; Computer Vision, Deep Learning, Machine Learning systems now used in production. Skilled at leading end-to-end research, annotation, experimentation, and deployment pipelines, I thrive on tackling interdisciplinary challenges that improve safety, accessibility, and human–machine interaction.
 
-**Software Engineer Intern** @ [Pepteam](https://pepteam.com.tr/) _(July 2021 - Sept 2021)_ <br>
-Mobile application that facilitates team management in companies. 
-  - Building UI widgets to digitize tasks in an organization.
-  - Designed and implemented firebase database for storing organizations, employess, customer.
-  - Query optimization
-  - **_Technologies used:_** Dart, Flutter, Firebase, Typescript).
-<br><br>
+# Experience
 
-## 📌 Projects
+## Ankaref (Industrial IoT), AI Software Engineer
 
-**NCBI Disease Classifier**<br>
-[Link](https://github.com/oguzakif/ncbi-disease-classifier)
-Disease word classifier model comparison with different types of neural networks (CNN, GRU, LSTM) using ncbi_disease dataset. This data was retrieved from Hugging face dataset api. The project aims to apply named entity recognition on disease names.
+- Aug 2024 – present
+- Ankara, Türkiye
+- Delivered real-time anomaly-detection pipeline for concrete-compression tests: YOLOv8 on Raspberry Pi 5 + Coral TPU, multi-RTSP ingestion via FFmpeg/GStreamer, OpenCV post-processing
+- Built end-to-end edge software, automated ML experiments with MLflow, and managed annotations in CVAT
+- Created SPT-hit audio classifier and drilling/idle stage detector using mel-spectrogram, RMS, and kurtosis features; optimized Boosted Tree model for CPU inference
+- Integrated ADXL375 accelerometer, rotary encoder, GPS, and INMP441 mic for multi-sensor analytics
+- Deployed Turkish speech-to-text service (whisper.cpp) with custom speaker diarization (Silero VAD + SpeechBrain embeddings + spectral clustering)
+- Dockerized all services and deployed on Edge devices. Managed CI/CD actions with internal Jenkins instance
+- Took part in the R&D projects, worked in Tubitak projects, and wrote project reports
 
-  - Preprocessing the ncbi_disease dataset (stopword and punctuation cleaning, vectorization).
-  - Compiling the data on different types of neural networks.
-  - **_Technologies used:_** Tensorflow, Pandas, Numpy, Hugging Face Dataset API.
-<br><br>
+## Algomedi, AI Software Engineer
 
-**Pathfinding and Maze Generation**<br>
-[Link](https://github.com/oguzakif/pathfinding-mazegeneration)
-The project's scope generating random mazes and solving them automatically.
+- Sept 2023 – Aug 2024
+- Ankara, Türkiye
+- Built ECG labeling application and curated in-house dataset for supervised training
+- Trained LightGBM model with hand crafted features, later published in Journal of Medical & Biological Engineering
+- Conducted SHAP analysis revealing HRV and QRS morphology as top predictors, aligning with cardiology practice
+- Packaged inference service and contributed to clinical-validation documentation
+- Took part in the R&D projects, worked in Kosgeb projects, and wrote project reports
 
-  - Creating a grid based maze with randomized prim's algorithm.
-  - Solving the maze with the DFS algorithm.
-  - **_Technologies used:_** Javascript, p5.js, html, css, bootstrap.
-<br><br>
+# Education
 
-**Crypto Project**<br>
-[Link](https://github.com/oguzakif/krypto_app)
-The project's scope is displaying the most used crypto currency values and showing the charts according to time series based data.
+## Hacettepe University, MSc in Computer Engineering
 
-  - Building the mobile application side of the project.
-  - Designing and implementing landing screen, currency list, detail page, handling chart api, crypto currency data api.
-  - **_Technologies used:_** Dart, Flutter, Node.js.
-<br><br>
+- Sept 2024 – present
+- Ankara, Türkiye
+- Working in Hacettepe SignLab research group as one of the primary researchers about the Sign Spotting topic for sign language recognition.
+- Mentoring junior researchers on PyTorch, data preprocessing, and experiment reproducibility.
+- Working in Tubitak 1001 project about Sign Language Translation, focusing on the use of transformer-based sequence models.
+- GPA: 3.74/4.0
 
-## 🎨 Skills
+## Dokuz Eylül University, BSc in Computer Engineering
 
-**Python**: Tensorflow, Pandas, Numpy<br>
-**Dart/Flutter** <br>
-**Java** <br>
-**Javascript**: Node.js, React.js <br>
-**SQL**: PostgreSQL <br>
-**NoSQL**: Firebase <br>
-**Git**
-<br><br>
+- Sept 2018 – June 2023
+- İzmir, Türkiye
+- Ranked 2nd in the Graduate Projects Competition in GBYF 2023 with [Video Object Remover](https://huggingface.co/spaces/oguzakif/video-object-remover) in Entertainment and Education category
+- GPA: 3.45/4.0
 
-## 💬 Languages
+## University of Konstanz, BSc in Computer Science
 
-**Turkish**: Native <br>
-**English**: B2 <br>
-**German**: A2
-<br><br>
+- Oct 2021 – Mar 2022
+- Konstanz, Germany
+- Courses: Machine Learning, Data Science
+- Erasmus+ exchange program
 
-## 👩🏼‍🎓 Education
+# Skills
 
-**Bachelor of Engineering** Computer Engineering<br>
-[Dokuz Eylül University](https://global.deu.edu.tr/) - Izmir, Turkey _(2018 - 2023)_
+- Programming Languages: Python, C#, Java, JavaScript, Bash
+- ML / DL Frameworks: PyTorch, TensorFlow, Keras, LightGBM, TensorFlow Lite, YOLO, Whisper, SpeechBrain, Silero VAD
+- Data & Experiment Tools: MLflow, CVAT, Weights & Biases, SHAP, Pandas, NumPy
+- Edge & Multimedia: FFmpeg, GStreamer, OpenCV, Coral TPU, Raspberry Pi 5, RTSP streaming, gRPC
+- DevOps & Version Control: Git, Docker, Hugging Face Spaces, Firebase
+- Operating Systems: Linux, Windows
+- Languages: English (B2), Turkish (native)
+# Publications
 
-**Erasmus+ International Exchange** Computer Science<br>
-[Konstanz University](https://www.uni-konstanz.de/en/) - Konstanz, Germany _(October 2021 - March 2022)_
+## Explainable AI for Specific Arrhythmia Detection: SHAP-Based Insights from Multi-Lead ECG Data ([10.1007/s40846-025-00949-0](https://doi.org/10.1007/s40846-025-00949-0))
+- Apr 2025
+- M.E. Kılıç, O.A. Tüfekçioğlu, Y.R. Yılancıoğlu, et al.
+- Journal of Medical & Biological Engineering
+
+## Physics-Informed Loss Functions for Enhancing Concrete Compressive Strength Prediction with Neural Networks 
+- July 2025
+- O.A. Tüfekçioğlu, M.Ö. Efe
+- Proc. 11th Int. Conf. on Control, Decision and Information Technologies (CODIT 2025)
+
