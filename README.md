@@ -27,7 +27,7 @@ AI engineer and M.Sc. researcher about Sign Language Spotting with a track recor
 ## Algomedi, AI Software Engineer
 
 - Sept 2023 – Aug 2024
-- Ankara, Türkiye
+- Izmir, Türkiye
 - Built ECG labeling application and curated in-house dataset for supervised training
 - Trained LightGBM model with hand crafted features, later published in Journal of Medical & Biological Engineering
 - Conducted SHAP analysis revealing HRV and QRS morphology as top predictors, aligning with cardiology practice
